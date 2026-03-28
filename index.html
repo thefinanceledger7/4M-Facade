@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4M Facade</title>
+
+  <!-- SEO -->
+  <meta name="description" content="4M Facade - Aluminium fabrication, curtain wall, structural glazing, ACP cladding and facade solutions.">
+  <meta name="keywords" content="aluminium works, facade, glazing, ACP, curtain wall">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+    body{background:#f5f9fc}
+
+    header{background:#0a2540;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:15px 30px;position:sticky;top:0;z-index:1000}
+    nav a{color:#fff;margin:0 12px;text-decoration:none;font-size:14px}
+    nav a:hover{color:skyblue}
+
+    .hero{height:100vh;position:relative;overflow:hidden}
+    .slide{position:absolute;width:100%;height:100%;background-size:cover;background-position:center;opacity:0;transition:1s}
+    .slide.active{opacity:1}
+
+    .hero-content{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:#fff;text-align:center}
+    .hero h2{font-size:45px}
+    .btn{margin-top:20px;padding:12px 25px;background:skyblue;border:none;border-radius:25px;cursor:pointer}
+
+    .section{padding:70px 20px;text-align:center}
+    .section h2{margin-bottom:20px;color:#0a2540}
+
+    .services{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
+    .card{background:#fff;padding:20px;width:260px;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,0.1);transition:0.3s}
+    .card:hover{transform:translateY(-10px)}
+
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px}
+    .gallery img{width:100%;border-radius:10px}
+
+    .clients{display:flex;justify-content:center;gap:30px;flex-wrap:wrap}
+    .clients div{background:#fff;padding:20px;border-radius:10px;box-shadow:0 5px 10px rgba(0,0,0,0.1)}
+
+    .contact form{max-width:400px;margin:auto;display:flex;flex-direction:column;gap:10px}
+    .contact input,.contact textarea{padding:10px;border:1px solid #ccc;border-radius:5px}
+    .contact button{background:#0a2540;color:#fff;padding:10px;border:none}
+
+    iframe{width:100%;height:300px;border:0;margin-top:20px}
+
+    footer{background:#0a2540;color:#fff;text-align:center;padding:20px;margin-top:30px}
+
+    .whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:15px;border-radius:50%;font-size:20px;text-decoration:none}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>4M Facade</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO SLIDER -->
+<section class="hero">
+  <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e')"></div>
+  <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1497366216548-37526070297c')"></div>
+  <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab')"></div>
+
+  <div class="hero-content">
+    <h2>Premium Facade & Aluminium Solutions</h2>
+    <p>Modern | Durable | Professional</p>
+    <button class="btn">Get Quote</button>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <h2>About Us</h2>
+  <p>4M Facade provides top-quality aluminium, glazing and facade systems for all types of projects.</p>
+</section>
+
+<section id="services" class="section">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">Aluminium Fabrication</div>
+    <div class="card">Curtain Wall</div>
+    <div class="card">Structural Glazing</div>
+    <div class="card">ACP Cladding</div>
+    <div class="card">Glass Facade</div>
+    <div class="card">Doors & Windows</div>
+  </div>
+</section>
+
+<section id="projects" class="section">
+  <h2>Our Projects</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c">
+    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab">
+  </div>
+</section>
+
+<section class="section">
+  <h2>Our Clients</h2>
+  <div class="clients">
+    <div>Client 1</div>
+    <div>Client 2</div>
+    <div>Client 3</div>
+  </div>
+</section>
+
+<section id="contact" class="section contact">
+  <h2>Contact Us</h2>
+
+  <form action="https://formspree.io/f/yourformid" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+
+  <!-- Google Map -->
+  <iframe src="https://maps.google.com/maps?q=india&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+
+  <p>Email: info@4mfacade.com</p>
+  <p>Phone: +1234567890</p>
+</section>
+
+<footer>
+  <p>© 2026 4M Facade. All Rights Reserved.</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/1234567890">💬</a>
+
+<script>
+  let slides=document.querySelectorAll('.slide');
+  let index=0;
+  setInterval(()=>{
+    slides[index].classList.remove('active');
+    index=(index+1)%slides.length;
+    slides[index].classList.add('active');
+  },3000);
+</script>
+
+</body>
+</html>
